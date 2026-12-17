@@ -149,7 +149,7 @@ and subscription.
 | **PyNet Platform** | [PyNet](https://github.com/RAEN-DT/PyNet) | Plugin for the six supported hosts, hosting the Python.NET engine |
 | **PyNet Bridge (MCP)** | [PyNetBridge](https://github.com/RAEN-DT/PyNetBridge) | MCP server connecting AI models to PyNET, with secure script validation |
 | **PyNet Library** | [PyNetLibrary](https://github.com/RAEN-DT/PyNetLibrary) | Reference scripts and AI context for every supported host |
-| **PyNet for VS Code** | [PyNetVSCode](https://github.com/RAEN-DT/PyNetVSCode) | This extension — embedded viewer + one-click bridge setup |
+| **PyNet for VS Code** | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RAENDT.pynet-viewer) | This extension — embedded viewer + one-click bridge setup |
 
 ---
 
@@ -171,7 +171,10 @@ production environments.
 
 ## 📄 License
 
-MIT © [RAEN Digital Tools](https://github.com/RAEN-DT)
+This repository is the extension's public page and issue tracker; its source is no longer
+published here. Versions up to 0.1.29 remain in this repository's history under the MIT licence.
+
+© [RAEN Digital Tools](https://github.com/RAEN-DT)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RAEN-DT/PyNet/main/Assets/RAENDigitalTools.png" alt="RAEN Digital Tools" width="180"><br/><br/>
