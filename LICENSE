@@ -1,21 +1,120 @@
-MIT License
+DRAFT — PENDING LEGAL REVIEW. Placeholders are marked [like this].
 
-Copyright (c) 2024-2026 RAEN DIGITAL TOOLS (PyNet Platform)
+PyNET BIM Assistant — Freeware Licence Agreement
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Copyright (c) 2024-2026 RAEN Digital Tools [full legal name, tax ID and registered address].
+All rights reserved.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This agreement is between you (an individual, or the organisation on whose behalf you install
+the software) and RAEN Digital Tools ("RAEN"). It covers the PyNET BIM Assistant extension for
+Visual Studio Code, in object-code form, together with its bundled viewer, scripts, reference
+documentation and updates (the "Software"). By installing or using the Software you accept
+this agreement. If you do not accept it, do not install or use the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. Licence
+
+   RAEN grants you a free, non-exclusive, non-transferable, revocable licence to install and use
+   the Software on any number of your own devices, for personal, internal or commercial purposes,
+   including your professional work for clients.
+
+2. Restrictions
+
+   Except as expressly allowed by this agreement or by mandatory law, you may not:
+
+   a) copy, distribute, sell, rent, lend, sublicense or publish the Software, or make it
+      available to third parties, other than by pointing them to the official distribution
+      channel (the Visual Studio Code Marketplace or other channels RAEN designates);
+   b) modify, adapt, translate or create derivative works of the Software;
+   c) reverse engineer, decompile or disassemble the Software, except to the extent that
+      applicable law expressly permits it despite this restriction (in particular, decompilation
+      to achieve interoperability under Article 6 of Directive 2009/24/EC and Article 100 of the
+      Spanish Intellectual Property Law);
+   d) remove or alter any copyright, trademark or licence notice in the Software;
+   e) use the Software to build a competing product, or offer it as a hosted service.
+
+3. Ownership
+
+   The Software is licensed, not sold. RAEN and its licensors keep all intellectual property
+   rights in it. "PyNET", "RAEN Digital Tools" and their logos are trademarks of RAEN; this
+   agreement grants no right to use them.
+
+4. Third-party components
+
+   The Software includes open-source components that are licensed to you under their own terms.
+   Those terms, and the notices they require, are listed in THIRD-PARTY-NOTICES. Nothing in this
+   agreement limits your rights under those licences.
+
+5. AI models and host applications
+
+   a) The Software does not include access to any AI model. Its chat uses models you are
+      entitled to through your own accounts (for example a GitHub Copilot subscription, or an API
+      key you provide). Your use of those models is governed by your agreements with their
+      providers, and prompts and model output are processed by the provider you choose.
+   b) The Software operates Autodesk Navisworks, Revit, Civil 3D and other host applications
+      through the PyNET plugin. You need valid licences for those applications; this agreement
+      grants none.
+   c) Scripts and changes proposed by an AI model may be wrong. You are responsible for
+      reviewing them before you approve them and before you rely on their results in your
+      projects.
+
+6. Data
+
+   The Software runs on your device. RAEN does not collect telemetry, usage data, models or
+   project data through the Software, and does not route your prompts through its own servers.
+   Data leaves your device only towards:
+
+   a) the AI provider you configure yourself;
+   b) the package sources the Software installs its components from: the uv installer
+      (astral.sh) and the Python Package Index (pypi.org), from which it downloads the
+      pynet-mcp-bridge package;
+   c) the Visual Studio Code Marketplace, for updates.
+
+   During setup the Software adds the PyNET bridge to the configuration files of the AI clients it
+   finds on your device (such as Claude Desktop, Claude Code, Codex, Cline, Roo Code and GitHub
+   Copilot). You can turn this off with the pynet.autoInstallBridgeOnStartup setting.
+
+7. Updates and support
+
+   RAEN may publish updates, and may change or discontinue the Software or any feature at any
+   time. Updates are covered by this agreement unless they come with a different one. RAEN has
+   no obligation to provide support; it may do so at its discretion through the public issue
+   tracker or at [info@raendt.com].
+
+8. No warranty
+
+   The Software is provided free of charge and "as is", without warranty of any kind, express or
+   implied, including warranties of merchantability, fitness for a particular purpose and
+   non-infringement, to the maximum extent permitted by applicable law.
+
+9. Limitation of liability
+
+   To the maximum extent permitted by applicable law, RAEN is not liable for any indirect,
+   incidental, special or consequential damages, loss of data, loss of profits, or damage to
+   models, drawings or projects arising from the use of or inability to use the Software. Nothing
+   in this agreement limits liability for wilful misconduct or gross negligence, or any liability
+   that cannot be limited under applicable law, including the rights of consumers under
+   mandatory consumer protection law.
+
+10. Termination
+
+    This licence ends automatically if you breach this agreement. You may end it at any time by
+    uninstalling the Software. On termination you must stop using the Software and delete every
+    copy. Sections 3, 4, 8, 9 and 12 survive termination.
+
+11. Earlier versions
+
+    Versions up to and including 0.1.29 of the Software were published under the MIT licence.
+    Copies of those versions obtained under that licence remain under it. This agreement applies
+    to later versions.
+
+12. Governing law and jurisdiction
+
+    This agreement is governed by Spanish law. Disputes will be submitted to the courts of
+    [Madrid, Spain], without prejudice to any mandatory right of a consumer to bring proceedings
+    in the courts of their place of residence.
+
+13. Entire agreement
+
+    This agreement is the entire agreement between you and RAEN regarding the Software. If any
+    provision is held unenforceable, the rest remains in force. RAEN may revise this agreement
+    for future versions of the Software; the revised version will be shipped with them.
