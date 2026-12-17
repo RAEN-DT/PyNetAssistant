@@ -13,7 +13,8 @@
 
 #
 
-**PyNET Viewer** brings federated BIM models into VS Code and connects your AI assistant to
+**PyNET BIM Assistant** is a free VS Code extension that brings federated BIM models and an AI
+chat into the editor, and connects that assistant to
 Autodesk **Navisworks**, **Revit** and **Civil 3D**, plus **Rhino**, **Tekla Structures** and
 **RIB Presto** — so it can explore, explain and operate the model
 in natural language, without leaving the editor.
@@ -31,6 +32,7 @@ Contact: **info@raendt.com** to request access.
 
 | | |
 | :--- | :--- |
+| **Built-in chat** | An assistant panel that operates your hosts and the viewer directly. It runs on the models of your GitHub Copilot subscription; prompts go straight to your model provider, never through RAEN servers. |
 | **3D BIM Viewer** | Open a `.pnt` package and navigate the federated model — spatial tree, element properties, sections, measurements and clash results. **Free, and works on its own.** |
 | **MCP Bridge setup** | One click installs `pynet-mcp-bridge` and configures every AI client it finds: Claude Desktop, Claude Code, Codex, Cline, Roo Code and GitHub Copilot. |
 | **Reference docs** | Installs the routing guides for each supported host locally, so your assistant knows which API to reach for before it writes a line. |
@@ -100,6 +102,7 @@ setup and housekeeping.
 
 | Command | Action |
 | :--- | :--- |
+| **PyNET: New Chat** | Starts a new conversation in the chat panel. |
 | **PyNET: Open BIM Model** | Opens a `.pnt` package in the embedded 3D viewer. |
 | **PyNET: Install / Repair MCP Bridge** | Installs or upgrades the bridge and reconfigures every detected AI client. |
 | **PyNET: Open Reference Library** | Opens the installed reference docs as a folder. |
@@ -149,7 +152,7 @@ and subscription.
 | **PyNet Platform** | [PyNet](https://github.com/RAEN-DT/PyNet) | Plugin for the six supported hosts, hosting the Python.NET engine |
 | **PyNet Bridge (MCP)** | [PyNetBridge](https://github.com/RAEN-DT/PyNetBridge) | MCP server connecting AI models to PyNET, with secure script validation |
 | **PyNet Library** | [PyNetLibrary](https://github.com/RAEN-DT/PyNetLibrary) | Reference scripts and AI context for every supported host |
-| **PyNet for VS Code** | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RAENDT.pynet-viewer) | This extension — embedded viewer + one-click bridge setup |
+| **PyNet for VS Code** | [Marketplace](https://marketplace.visualstudio.com/items?itemName=RAENDT.pynet-viewer) | This extension — built-in chat, embedded viewer and one-click bridge setup |
 
 ---
 
@@ -171,8 +174,9 @@ production environments.
 
 ## 📄 License
 
-This repository is the extension's public page and issue tracker; its source is no longer
-published here. Versions up to 0.1.29 remain in this repository's history under the MIT licence.
+PyNET BIM Assistant is **free to use**. It is closed source: this repository is its public page
+and issue tracker, not its code. Versions up to 0.1.29 were published under the MIT licence and
+remain in this repository's history.
 
 © [RAEN Digital Tools](https://github.com/RAEN-DT)
 
